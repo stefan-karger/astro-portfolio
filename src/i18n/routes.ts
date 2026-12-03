@@ -22,6 +22,11 @@ export const routes = {
   privacy: {
     de: "datenschutz",
     en: "privacy-policy"
+  },
+
+  mechaTodoPrivacy: {
+    de: "apps/mecha-todo/datenschutz",
+    en: "apps/mecha-todo/privacy-policy"
   }
 } as const
 
