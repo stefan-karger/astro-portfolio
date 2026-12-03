@@ -20,11 +20,12 @@ Datenschutzerklärung einzutragen. Die App verlinkt die Fassung in ihrer
 aktuellen Sprache und enthält beide Texte wörtlich. Eine Änderung hier muss
 deshalb auch in der App erfolgen und umgekehrt.
 
-Die Texte beschreiben das geplante Verhalten von Version 1.0.0. Vor dem Release
-sind sie gegen die fertige App zu prüfen: Berechtigungen im Release-Manifest,
-Ausschluss von Backup und Geräteübertragung, Inhalt technischer Fehlerberichte
-und die Bezeichnungen in der Oberfläche.
+Am 3. Dezember 2026 wurden die Texte gegen den Release-Kandidaten 0.1.2 geprüft:
+keine Laufzeit-Berechtigungen im Release-Manifest, Backup und Geräteübertragung
+ausgeschlossen, keine eigenen Fehlerberichte, Bezeichnungen wie in der
+Oberfläche. Ergänzt wurde der Vertrieb der APK über GitHub. Ändert sich das
+Verhalten der App, sind die Texte erneut zu prüfen.
 
-Zum Release ersetzt der Google-Play-Link den Hinweis "in Entwicklung" auf den
-App-Seiten. Dann ist auch neu zu entscheiden, ob die App-Seiten indexiert werden
+Zum Release ersetzt der Google-Play-Link den Hinweis "erscheint demnächst bei
+Google Play" auf den App-Seiten. Dann ist auch neu zu entscheiden, ob die App-Seiten indexiert werden
 sollen.
