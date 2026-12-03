@@ -88,7 +88,7 @@ export const en = {
           "Independent design, development, and long-term maintenance of internal software for sales, service, and IT. A key focus is building a central web application that gradually brings together information and functionality from existing business applications."
       },
       junksplayground: {
-        role: "Software Engineer & Technical Advisor",
+        role: "Senior Software Engineer & Technical Advisor",
         type: "Side job",
         summary:
           "Development and long-term maintenance of an integration between JTL-Wawi and Cardmarket for automated inventory, order, and price synchronization. Technical advice to company management on automation, system architecture, and new software projects."
